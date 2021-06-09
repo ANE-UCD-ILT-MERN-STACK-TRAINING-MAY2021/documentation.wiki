@@ -1,1 +1,1 @@
-Setup we have - Build Time and Run Time
+Setup we have - Build Time (NPM/Any registry) and Run Time (S3 Publish) , container application
